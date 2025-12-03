@@ -1,0 +1,13 @@
+# pycache/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+project_structure.txt
+__pycache__/
+mlrun/
+artifacts/
+data/
+

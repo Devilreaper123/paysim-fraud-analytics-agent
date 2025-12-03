@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/Notebook%20Files/LLM/mlruns/763488697806471946/35c9d7ec81c14cfbb09f4bb0e1432fa6/artifacts
+end_time: 1764787628219
+entry_point_name: ''
+experiment_id: '763488697806471946'
+lifecycle_stage: active
+run_id: 35c9d7ec81c14cfbb09f4bb0e1432fa6
+run_name: classical_logreg
+run_uuid: 35c9d7ec81c14cfbb09f4bb0e1432fa6
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764787609208
+status: 3
+tags: []
+user_id: ronit

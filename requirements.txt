@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+torch
+python-dotenv
+google-generativeai
+langchain
+langchain-google-genai
